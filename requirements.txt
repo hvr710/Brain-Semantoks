@@ -5,3 +5,4 @@ pandas
 PyYAML
 einops
 scikit-learn
+nibabel
